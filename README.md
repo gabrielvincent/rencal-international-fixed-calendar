@@ -1,6 +1,6 @@
 # International Fixed Calendar for renCal
 
-A custom [renCal](https://rencal.org) view that renders your calendars on the **International Fixed Calendar** (Cotsworth Plan): 13 months of exactly 28 days (Sunday–Saturday), including **Sol** (month 7, starting Gregorian June 18), **Leap Day** after June 28 in leap years, and **Year Day** after December 28.
+A custom [renCal](https://rencal.org) view that renders your calendars on the [**International Fixed Calendar**](https://en.wikipedia.org/wiki/International_Fixed_Calendar) (Cotsworth Plan): 13 months of exactly 28 days (Sunday–Saturday), including **Sol** (month 7, starting Gregorian June 18), **Leap Day** after June 28 in leap years, and **Year Day** after December 28.
 
 ![International Fixed Calendar view in renCal](preview.png)
 
