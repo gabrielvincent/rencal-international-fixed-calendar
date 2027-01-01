@@ -1,0 +1,10 @@
+id = "gabrielvincent.international-fixed-calendar"
+name = "International Fixed Calendar"
+description = "13-month, 28-day International Fixed Calendar (Cotsworth Plan) view with Sol, Leap Day, and Year Day."
+version = "0.1.0"
+min_rencal_version = "0.11.0"
+
+[[contributes.views]]
+id = "ifc"
+name = "Fixed (13-Month)"
+bundle = "dist/ifc.nsh.js"
